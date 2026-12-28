@@ -148,7 +148,7 @@ Music festival — ticketing, event SEO and Google Ads, built &amp; positioned b
 <code>Ticketing</code> <code>SEO</code> <code>Google Ads</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://www.maxgrind.app/es"><img src="./assets/work/maxgrind.jpg" alt="MaXGrind website"></a>
+<img src="./assets/work/maxgrind.jpg" alt="MaXGrind website">
 <h3>MaXGrind <sub><sup>beta</sup></sub></h3>
 MMA &amp; strength-training tracker — moving from web to native mobile.<br/><br/>
 <code>React Native</code> <code>Expo</code> <code>Supabase</code> <code>PostgreSQL</code>
